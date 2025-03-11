@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title><%= country.name %> - Travel Guide</title>
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+  <header>
+    <h1>Travel Guide 🗺️</h1>
+  </header>
+
+  <!-- Results Hero Section with travel background -->
+  <section class="results-hero">
+    <h2><%= country.name %></h2>
+  </section>
+
+  <main class="results-content">
+    <section class="country-info">
+      <div class="flag-container">
+        <img src="<%= country.flag %>" alt="Flag of <%= country.name %>" class="flag" />
+      </div>
+      <div class="info-details">
+        <p><strong>Population:</strong> <%= country.population.toLocaleString() %></p>
+        <p><strong>Timezones:</strong> <%= country.timezones.join(', ') %></p>
+        <p><strong>Currencies:</strong>
+          <% for (let key in country.currencies) { %>
+            <%= country.currencies[key].name %> (<%= country.currencies[key].symbol %>)
+          <% } %>
+        </p>
+        <p><strong>Languages:</strong> <%= Object.values(country.languages).join(', ') %></p>
+      </div>
+    </section>
+
+    <section class="cities-section">
+      <h3>Major Cities</h3>
+      <% if (cities && cities.length > 0) { %>
+        <div class="cities-list">
+          <% cities.forEach(city => { %>
+            <div class="city-card">
+              <h4><%= city.name %></h4>
+              <p>Population: <%= city.population ? city.population.toLocaleString() : 'N/A' %></p>
+            </div>
+          <% }) %>
+        </div>
+      <% } else { %>
+        <p>No major cities found for this country.</p>
+      <% } %>
+    </section>
+
+    <div class="back-section">
+      <a href="/" class="back-btn">Search Again</a>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Travel Guide</p>
+  </footer>
+</body>
+</html>

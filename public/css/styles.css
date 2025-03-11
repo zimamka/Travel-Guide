@@ -1,0 +1,231 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Arial', sans-serif;
+  background-color: #f0f8ff;
+  color: #333;
+  line-height: 1.6;
+  padding-bottom: 60px; /* Ensure footer space */
+}
+
+/* Header */
+header {
+  background: #004d7a;
+  color: #fff;
+  padding: 1rem 0;
+  text-align: center;
+}
+
+/* Footer */
+footer {
+  background: #004d7a;
+  color: #fff;
+  text-align: center;
+  padding: 0.5rem;
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+}
+
+/* Hero Section for Index Page */
+.hero {
+  background: url('/images/sydneyai.jpg') no-repeat center center/cover;
+  background-color: #3a8fb7; /* fallback color */
+  position: relative;
+  min-height: 80vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 0 1rem;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  background: rgba(0, 0, 0, 0.5);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+  color: #fff;
+  max-width: 600px;
+  margin: auto;
+}
+
+.hero-content h2 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.hero-content p {
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+}
+
+/* Centered, Enlarged Search Form */
+.search-form {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 1rem;
+}
+
+.search-form input[type="text"] {
+  padding: 1rem;
+  font-size: 1.2rem;
+  width: 300px;
+  border: none;
+  border-radius: 5px 0 0 5px;
+  outline: none;
+}
+
+.search-form button {
+  padding: 1rem;
+  font-size: 1.2rem;
+  border: none;
+  background: #ff6f61;
+  color: #fff;
+  border-radius: 0 5px 5px 0;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.search-form button:hover {
+  background: #e65b50;
+}
+
+/* Results Hero Section */
+.results-hero {
+  background: url('') no-repeat center center/cover;
+  background-color: #3a8fb7;
+  color: #fff;
+  padding: 2rem;
+  text-align: center;
+}
+
+.results-hero h2 {
+  font-size: 2.5rem;
+}
+
+/* Results Content */
+.results-content {
+  max-width: 1000px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+/* Country Info Section */
+.country-info {
+  background: rgba(255, 255, 255, 0.95);
+  padding: 1.5rem;
+  border-radius: 10px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.flag-container {
+  flex: 1 1 150px;
+  text-align: center;
+}
+
+.flag {
+  width: 150px;
+  height: auto;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+}
+
+.info-details {
+  flex: 2 1 300px;
+  font-size: 1rem;
+}
+
+.info-details p {
+  margin-bottom: 0.5rem;
+}
+
+/* Cities Section */
+.cities-section {
+  background: rgba(255, 255, 255, 0.95);
+  padding: 1.5rem;
+  border-radius: 10px;
+  margin-bottom: 2rem;
+}
+
+.cities-section h3 {
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+.cities-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.city-card {
+  background: #fff;
+  border: 1px solid #ddd;
+  padding: 1rem;
+  width: 200px;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.city-card h4 {
+  margin-bottom: 0.5rem;
+  font-size: 1.2rem;
+}
+
+/* Back Section */
+.back-section {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.back-btn {
+  text-decoration: none;
+  background: #ff6f61;
+  padding: 0.8rem 1.5rem;
+  color: #fff;
+  border-radius: 5px;
+  transition: background 0.3s ease;
+}
+
+.back-btn:hover {
+  background: #e65b50;
+}
+
+/* Responsive Styles */
+@media (max-width: 768px) {
+  .hero-content h2 {
+    font-size: 2rem;
+  }
+  .search-form input[type="text"] {
+    width: 200px;
+  }
+  .country-info {
+    flex-direction: column;
+  }
+  .cities-list {
+    flex-direction: column;
+    align-items: center;
+  }
+}
